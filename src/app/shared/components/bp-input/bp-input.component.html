@@ -1,0 +1,13 @@
+<div class="bp-input-container" [class.is-invalid]="isInvalid">
+  {{labelRef}}
+  <label class="title" [ngClass]="{'disabled-text':disabled}">
+    <ng-content  select="[bp-label]"></ng-content>
+  </label>
+  <input [min]="minDate" [type]="type" [placeholder]="placeholder" [value]="value" [disabled]="disabled" [ngClass]="{'disabled-input':disabled}"
+    (input)="onInputChange($event)" (blur)="onBlur()">
+  @if (isInvalid) {
+  <div class="error-message">
+    {{ errorMessage }}
+  </div>
+  }
+</div>

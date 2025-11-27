@@ -1,0 +1,12 @@
+<app-product-search (search)="applyFilter($event)"></app-product-search>
+<div class="card">
+    <app-product-table
+    (productReload)="loadProducts()"
+    [products]="filteredProducts" [pageSize]="pageSize">
+    </app-product-table>
+
+    <app-product-pagination [totalResults]="totalResults" [pageSize]="pageSize" [pageSizeOptions]="pageSizeOptions"
+        (pageSizeChange)="onPageSizeChange($event)"  [pages]="pages"   (currentPageChange)="onCurrentPageChange($event)">
+    </app-product-pagination>
+
+</div>

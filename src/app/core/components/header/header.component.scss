@@ -1,0 +1,19 @@
+.df-center {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  top: 30px;
+}
+
+.header {
+  padding: 16px 0;
+}
+
+.logo-text {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #1a3d7a;
+  letter-spacing: 1px;
+}
